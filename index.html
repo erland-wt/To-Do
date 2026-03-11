@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fondamento Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fondamento:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- Italianno Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <h1>To-Do List</h1>
+        <p class="subTitle">Make yourself more productive</p>
+        <div id="taskInputContainer">
+            <input type="text" id="taskInput" placeholder="What needs to be done?" autocomplete="off">
+            <button id="addTaskButton">Add Task</button>
+        </div>
+
+        <div id="filterContainer">
+            <button class="filterButton active" data-filter="all">All</button>
+
+            <button class="filterButton" data-filter="active">Active</button>
+
+            <button class="filterButton" data-filter="completed">Completed</button>
+        </div>
+
+        <div id="clearCompletedContainer">
+            <div id="taskLeftContainer"></div>
+
+            <button id="clearCompletedButton">Clear Completed Tasks</button>
+        </div>
+
+        <div id="taskListContainer">
+            <ul id="tasksList"></ul>
+        </div>
+
+        <div id="confirmDeleteContainer">
+            <div class="confirmModal">
+                <p class="confirmDeleteMessage"></p>
+                <div id="confirmButtons">
+                    <button id="confirmDeleteYes">Yes</button>
+                    <button id="confirmDeleteNo">No</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/app.js"></script>
+</html>
